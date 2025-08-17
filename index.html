@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <style type="text/tailwindcss">
+      @theme {
+        --font-poiret: "Poiret One", sans-serif;
+      }
+    </style>
+    <title>Document</title>
+  </head>
+  <body>
+    <div class="main">
+      <div class="loading" >
+        <span class="loading-circle"></span>
+        </div>
+      <div class="w-1/3 font-poiret left-side">
+        <div class="input-section">
+          <input
+            type="text"
+            placeholder="Enter the city's name"
+            class="city-input"
+          />
+          <button class="search fas fa-search"></button>
+        </div>
+        <div class="toggle-btn-container">
+          <button  class="toggle-btn">Show in °F</button>
+        </div>
+        <div class="weather-status">
+          <i class="weather-icon" ></i>
+          <h2 class="tempr">°C</h2>
+          <span class="weather text-3xl"></span>
+          <span class="line"></span>
+          <div class="date-details">
+            <span class="date"> </span>
+            <span class="hour"></span>
+            <span class="day"></span>
+          </div>
+          <h3 class="location"></h3>
+        </div>
+      </div>
+      <div class="w-2/3 right-side">
+        <div class="weather-details">
+          <div class="weather-details-card ">
+            <span> latitude </span>
+            <p class="latitude"></p>
+          </div>
+          <div class="weather-details-card ">
+            <span> longitude </span>
+            <p class="longitude"></p>
+          </div>
+          <div class=weather-details-card ">
+            <span> Weather </span>
+            <p class="weather"></p>
+          </div>
+          <div class="weather-details-card ">
+            <span> wind speed</span>
+            <p class="wind-speed"></p>
+          </div>
+        </div>
+        <div>
+          <h4 class="recently-search-title font-poiret">Recently searched</h4>
+          <ul class="recent-searches"></ul>
+        </div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
